@@ -1,0 +1,15 @@
+{
+  "collectionName": "components_elements_item_de_listas",
+  "info": {
+    "displayName": "Item de Lista",
+    "icon": "check"
+  },
+  "options": {},
+  "attributes": {
+    "textoDoItemDeLista": {
+      "type": "text",
+      "minLength": 5,
+      "maxLength": 1000
+    }
+  }
+}

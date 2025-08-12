@@ -1,0 +1,35 @@
+{
+  "collectionName": "components_layout_heroes",
+  "info": {
+    "displayName": "Hero",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "textoDeTitulo": {
+      "type": "string"
+    },
+    "subtexto": {
+      "type": "text"
+    },
+    "PlayerRadio": {
+      "displayName": "Link",
+      "type": "component",
+      "repeatable": false,
+      "component": "elements.link"
+    },
+    "botaoDoBanner": {
+      "type": "component",
+      "repeatable": true,
+      "component": "elements.link"
+    },
+    "imagem": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": [
+        "images"
+      ]
+    }
+  }
+}

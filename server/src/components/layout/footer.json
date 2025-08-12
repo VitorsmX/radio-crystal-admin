@@ -1,0 +1,30 @@
+{
+  "collectionName": "components_layout_footers",
+  "info": {
+    "displayName": "Footer",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "text": {
+      "type": "text"
+    },
+    "LinkRedeSocialComTitulo": {
+      "displayName": "Seções de Links Com Titulo",
+      "type": "component",
+      "repeatable": true,
+      "component": "elements.secoes-de-links-com-titulo"
+    },
+    "LogoRodape": {
+      "type": "component",
+      "repeatable": false,
+      "component": "elements.logo-with-image"
+    },
+    "TextoComLinkDireitoAutoral": {
+      "type": "component",
+      "repeatable": false,
+      "component": "elements.link",
+      "required": true
+    }
+  }
+}

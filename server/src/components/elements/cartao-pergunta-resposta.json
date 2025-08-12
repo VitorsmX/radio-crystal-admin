@@ -1,0 +1,20 @@
+{
+  "collectionName": "components_elements_cartao_pergunta_respostas",
+  "info": {
+    "displayName": "Cartão Pergunta/ Resposta",
+    "icon": "question"
+  },
+  "options": {},
+  "attributes": {
+    "Pergunta": {
+      "type": "string",
+      "required": true
+    },
+    "Resposta": {
+      "type": "text",
+      "required": true,
+      "minLength": 3,
+      "maxLength": 400
+    }
+  }
+}

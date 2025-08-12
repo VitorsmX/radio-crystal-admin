@@ -1,0 +1,33 @@
+{
+  "collectionName": "components_layout_secao_de_times",
+  "info": {
+    "displayName": "Seção de Time",
+    "icon": "user"
+  },
+  "options": {},
+  "attributes": {
+    "titulo": {
+      "type": "string",
+      "required": true,
+      "minLength": 5
+    },
+    "subtitulo": {
+      "type": "string",
+      "required": true,
+      "minLength": 5
+    },
+    "CardDePessoa": {
+      "type": "component",
+      "repeatable": true,
+      "component": "elements.card-de-avatar-unico",
+      "required": true,
+      "min": 1
+    },
+    "BotaoDoTimeCTA": {
+      "type": "component",
+      "repeatable": false,
+      "component": "elements.botao-com-link",
+      "required": true
+    }
+  }
+}

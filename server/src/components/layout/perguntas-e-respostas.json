@@ -1,0 +1,26 @@
+{
+  "collectionName": "components_layout_perguntas_e_respostas",
+  "info": {
+    "displayName": "Perguntas e Respostas",
+    "icon": "information"
+  },
+  "options": {},
+  "attributes": {
+    "TituloPerguntasERespostas": {
+      "type": "string"
+    },
+    "subtitulo": {
+      "type": "string",
+      "required": true,
+      "minLength": 5
+    },
+    "CartaoPerguntaResposta": {
+      "displayName": "Cartão Pergunta/ Resposta",
+      "type": "component",
+      "repeatable": true,
+      "component": "elements.cartao-pergunta-resposta",
+      "required": true,
+      "min": 1
+    }
+  }
+}

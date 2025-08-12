@@ -1,0 +1,23 @@
+{
+  "collectionName": "components_elements_card_ganhadors",
+  "info": {
+    "displayName": "CardGanhador",
+    "icon": "emotionHappy"
+  },
+  "options": {},
+  "attributes": {
+    "NomeGanhador": {
+      "type": "string"
+    },
+    "CidadeGanhador": {
+      "type": "string"
+    },
+    "PremioQueGanhou": {
+      "type": "string"
+    },
+    "GanhadorSigiloso": {
+      "type": "boolean",
+      "default": false
+    }
+  }
+}

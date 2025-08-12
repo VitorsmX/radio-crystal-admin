@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_elements_botaos",
+  "info": {
+    "displayName": "Botão",
+    "icon": "cursor"
+  },
+  "options": {},
+  "attributes": {
+    "texto": {
+      "type": "string"
+    },
+    "link": {
+      "type": "string"
+    },
+    "externo": {
+      "type": "boolean"
+    }
+  }
+}

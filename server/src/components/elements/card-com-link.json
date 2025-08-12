@@ -1,0 +1,32 @@
+{
+  "collectionName": "components_elements_card_com_links",
+  "info": {
+    "displayName": "Card Com Link",
+    "icon": "cursor",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "Imagem": {
+      "type": "media",
+      "multiple": false,
+      "required": true,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "titulo": {
+      "type": "string"
+    },
+    "descricao": {
+      "type": "richtext",
+      "minLength": 10
+    },
+    "link": {
+      "type": "string"
+    },
+    "externo": {
+      "type": "boolean"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "collectionName": "components_elements_atributos_da_pessoas",
+  "info": {
+    "displayName": "Atributos da Pessoa",
+    "icon": "walk"
+  },
+  "options": {},
+  "attributes": {
+    "AtributoPessoa": {
+      "type": "string"
+    }
+  }
+}

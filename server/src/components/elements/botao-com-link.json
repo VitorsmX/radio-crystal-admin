@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_elements_botao_com_links",
+  "info": {
+    "displayName": "BotaoComLink",
+    "icon": "attachment"
+  },
+  "options": {},
+  "attributes": {
+    "textoBotao": {
+      "type": "string",
+      "required": true,
+      "minLength": 5
+    },
+    "link": {
+      "type": "string",
+      "required": true
+    }
+  }
+}

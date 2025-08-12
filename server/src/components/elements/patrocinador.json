@@ -1,0 +1,30 @@
+{
+  "collectionName": "components_elements_patrocinadors",
+  "info": {
+    "displayName": "Patrocinador",
+    "icon": "store",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "imagemMarca": {
+      "type": "media",
+      "multiple": false,
+      "required": true,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "texto": {
+      "type": "string"
+    },
+    "NumeroDeEstrelas": {
+      "type": "decimal",
+      "default": 5,
+      "required": true
+    },
+    "link": {
+      "type": "string"
+    }
+  }
+}

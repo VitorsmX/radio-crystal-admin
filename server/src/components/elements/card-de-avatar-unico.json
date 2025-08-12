@@ -1,0 +1,45 @@
+{
+  "collectionName": "components_elements_card_de_avatar_unicos",
+  "info": {
+    "displayName": "Card de Avatar Único",
+    "icon": "book",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "Avatar": {
+      "type": "media",
+      "multiple": false,
+      "required": true,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "QrCodeAvatar": {
+      "type": "media",
+      "multiple": true,
+      "required": true,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "NomePessoa": {
+      "type": "string",
+      "required": true,
+      "maxLength": 50,
+      "minLength": 5
+    },
+    "atributosPessoa": {
+      "type": "component",
+      "repeatable": true,
+      "component": "elements.atributos-da-pessoa"
+    },
+    "linkSociais": {
+      "displayName": "Links e Icones Redes Sociais",
+      "type": "component",
+      "repeatable": true,
+      "component": "elements.links-e-icones-redes-sociais",
+      "required": true
+    }
+  }
+}

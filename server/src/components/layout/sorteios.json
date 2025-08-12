@@ -1,0 +1,31 @@
+{
+  "collectionName": "components_layout_sorteios",
+  "info": {
+    "displayName": "Sorteios",
+    "icon": "rocket",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "textoDeTituloSorteio": {
+      "type": "string"
+    },
+    "DescricaoSorteio": {
+      "type": "string"
+    },
+    "BotaoComLink": {
+      "displayName": "BotaoComLink",
+      "type": "component",
+      "repeatable": false,
+      "component": "elements.botao-com-link"
+    },
+    "Icone": {
+      "allowedTypes": [
+        "images"
+      ],
+      "type": "media",
+      "multiple": false,
+      "required": false
+    }
+  }
+}

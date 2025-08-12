@@ -1,0 +1,91 @@
+{
+  "kind": "collectionType",
+  "collectionName": "sorteios",
+  "info": {
+    "singularName": "sorteio",
+    "pluralName": "sorteios",
+    "displayName": "Sorteio"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {
+    "i18n": {
+      "localized": true
+    }
+  },
+  "attributes": {
+    "tituloComDoisSubtitulos": {
+      "type": "component",
+      "repeatable": false,
+      "component": "elements.titulo-com-dois-subtitulos",
+      "required": true,
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    },
+    "CardDeSorteio": {
+      "displayName": "Card de Sorteio",
+      "type": "component",
+      "repeatable": true,
+      "component": "elements.card-de-sorteio",
+      "required": false,
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    },
+    "dataSorteio": {
+      "type": "datetime",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    },
+    "FinalizouSorteio": {
+      "type": "boolean",
+      "default": false,
+      "required": true,
+      "pluginOptions": {
+        "i18n": {
+          "localized": false
+        }
+      }
+    },
+    "identificadorUnicoParaSorteio": {
+      "type": "uid",
+      "required": true,
+      "maxLength": 100
+    },
+    "linkDoFormularioDoSorteio": {
+      "type": "string",
+      "required": true,
+      "minLength": 3
+    },
+    "ItemSorteado": {
+      "type": "string",
+      "required": true,
+      "minLength": 5,
+      "pluginOptions": {
+        "i18n": {
+          "localized": false
+        }
+      }
+    },
+    "cardGanhador": {
+      "displayName": "CardGanhador",
+      "type": "component",
+      "repeatable": true,
+      "component": "elements.card-ganhador",
+      "pluginOptions": {
+        "i18n": {
+          "localized": false
+        }
+      }
+    }
+  }
+}

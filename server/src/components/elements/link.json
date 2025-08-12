@@ -1,0 +1,24 @@
+{
+  "collectionName": "components_elements_links",
+  "info": {
+    "displayName": "Link",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "link": {
+      "type": "string"
+    },
+    "texto": {
+      "type": "string"
+    },
+    "externo": {
+      "type": "boolean",
+      "default": false
+    },
+    "destaquePrimario": {
+      "type": "boolean",
+      "default": false
+    }
+  }
+}

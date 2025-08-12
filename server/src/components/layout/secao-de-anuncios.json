@@ -1,0 +1,15 @@
+{
+  "collectionName": "components_layout_secao_de_anuncios",
+  "info": {
+    "displayName": "Seção de Anúncios",
+    "icon": "cast"
+  },
+  "options": {},
+  "attributes": {
+    "CardDeAnuncio": {
+      "type": "component",
+      "repeatable": true,
+      "component": "elements.card-com-link"
+    }
+  }
+}

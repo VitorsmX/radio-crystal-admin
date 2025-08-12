@@ -1,0 +1,30 @@
+{
+  "collectionName": "components_elements_card_de_sorteios",
+  "info": {
+    "displayName": "Card de Sorteio",
+    "icon": "book"
+  },
+  "options": {},
+  "attributes": {
+    "imagensSorteio": {
+      "allowedTypes": [
+        "images"
+      ],
+      "type": "media",
+      "multiple": true,
+      "required": true
+    },
+    "Descricao": {
+      "type": "text",
+      "required": true,
+      "minLength": 10,
+      "maxLength": 700
+    },
+    "listaSimples": {
+      "displayName": "Lista Simples",
+      "type": "component",
+      "repeatable": false,
+      "component": "elements.lista-simples"
+    }
+  }
+}

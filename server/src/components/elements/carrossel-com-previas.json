@@ -1,0 +1,33 @@
+{
+  "collectionName": "components_elements_carrossel_com_previas",
+  "info": {
+    "displayName": "Carrossel com Previas",
+    "icon": "landscape",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "tituloComDoisSubtitulos": {
+      "displayName": "Titulo com Dois Subtítulos",
+      "type": "component",
+      "repeatable": false,
+      "component": "elements.titulo-com-dois-subtitulos",
+      "required": true
+    },
+    "carrosselPrevia": {
+      "displayName": "Carrossel",
+      "type": "component",
+      "repeatable": false,
+      "component": "elements.carrossel",
+      "max": 10,
+      "min": 1
+    },
+    "botao": {
+      "displayName": "Botão",
+      "type": "component",
+      "repeatable": false,
+      "component": "elements.botao",
+      "required": true
+    }
+  }
+}

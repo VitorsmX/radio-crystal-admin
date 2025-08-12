@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_elements_lista_simples",
+  "info": {
+    "displayName": "Lista Simples",
+    "icon": "bulletList"
+  },
+  "options": {},
+  "attributes": {
+    "TituloDaLista": {
+      "type": "string",
+      "required": true,
+      "default": "Regras para participar",
+      "minLength": 5
+    },
+    "itemDeLista": {
+      "displayName": "Item de Lista",
+      "type": "component",
+      "repeatable": true,
+      "component": "elements.item-de-lista"
+    }
+  }
+}

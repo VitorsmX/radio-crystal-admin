@@ -1,0 +1,31 @@
+{
+  "collectionName": "components_layout_patrocinadores",
+  "info": {
+    "displayName": "Patrocinadores",
+    "icon": "briefcase",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "textoDeTitulo": {
+      "type": "string"
+    },
+    "marcaComFoto": {
+      "displayName": "Patrocinador",
+      "type": "component",
+      "repeatable": true,
+      "component": "elements.patrocinador",
+      "max": 25,
+      "min": 1,
+      "required": true
+    },
+    "imagemDeFundo": {
+      "type": "media",
+      "multiple": false,
+      "required": true,
+      "allowedTypes": [
+        "images"
+      ]
+    }
+  }
+}

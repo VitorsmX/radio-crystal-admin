@@ -1,0 +1,27 @@
+{
+  "collectionName": "components_layout_secao_de_previas",
+  "info": {
+    "displayName": "Seção de Prévias"
+  },
+  "options": {},
+  "attributes": {
+    "CarrosselComPreviasBlog": {
+      "type": "component",
+      "repeatable": false,
+      "component": "elements.carrossel-com-previas"
+    },
+    "ModoAutomatico": {
+      "type": "boolean",
+      "default": false,
+      "required": true
+    },
+    "ImagemDeFundo": {
+      "allowedTypes": [
+        "images"
+      ],
+      "type": "media",
+      "multiple": false,
+      "required": false
+    }
+  }
+}

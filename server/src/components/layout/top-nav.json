@@ -1,0 +1,26 @@
+{
+  "collectionName": "components_layout_top_navs",
+  "info": {
+    "displayName": "Top Nav",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "navItems": {
+      "type": "component",
+      "repeatable": true,
+      "component": "elements.link"
+    },
+    "cta": {
+      "type": "component",
+      "repeatable": false,
+      "component": "elements.link"
+    },
+    "LogoWithImage": {
+      "displayName": "Logo With Image",
+      "type": "component",
+      "repeatable": true,
+      "component": "elements.logo-with-image"
+    }
+  }
+}

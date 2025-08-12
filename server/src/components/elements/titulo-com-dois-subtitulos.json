@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_elements_titulo_com_dois_subtitulos",
+  "info": {
+    "displayName": "Titulo com Dois Subtítulos",
+    "icon": "bold"
+  },
+  "options": {},
+  "attributes": {
+    "subtitulo": {
+      "type": "string"
+    },
+    "titulo": {
+      "type": "string"
+    },
+    "subtituloSublinhado": {
+      "type": "string"
+    }
+  }
+}
